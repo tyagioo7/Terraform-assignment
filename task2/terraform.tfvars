@@ -1,0 +1,5 @@
+aws_region       = "ap-south-1"
+ami_id           = "ami-032eca770b5d15e72"
+instance_type    = "t2.micro"
+ssh_allowed_cidr = "122.161.79.78/32"
+key_name         = "aws-assignment"
